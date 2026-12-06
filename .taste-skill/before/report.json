@@ -1,0 +1,4439 @@
+{
+ "url": "Index-IELTS.html",
+ "at": "2026-12-06T19:20:34.671Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.94,
+    0.51,
+    0.67,
+    0.8,
+    1,
+    0.94,
+    0.79,
+    1
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 18,
+    "transitions": 6,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 6965,
+     "screens": 7.7,
+     "words": 1098,
+     "img": 3,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "4AP7uFb4BILzE8Irvua1ASjwYALKJt1tPJpgZwyOfXIbd79N",
+      "PIMLxavymOxAquwdNqIBIIvhV+egYYv0sc9itHi6+k8bxpCE"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✦"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "8.0",
+     "words": 1,
+     "chars": 3,
+     "lines": 1,
+     "size": 128,
+     "vw": 8.9,
+     "font": "Montserrat",
+     "weight": 800,
+     "tracking": -0.08,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.25,
+     "top": 323,
+     "gradientText": true,
+     "tag": "div",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+     "words": 7,
+     "lines": 4,
+     "size": 79,
+     "font": "Montserrat"
+    },
+    "headings": [
+     {
+      "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "words": 7,
+      "chars": 35,
+      "lines": 4,
+      "size": 79,
+      "vw": 5.5,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 220,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "8.0",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 128,
+      "vw": 8.9,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.08,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.25,
+      "top": 323,
+      "gradientText": true,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8–10",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 929,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "0 → 6.5+",
+      "words": 3,
+      "chars": 8,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 929,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "120'",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 929,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Zoom",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 929,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Hi, I'm Như!",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.63,
+      "top": 1205,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Chọn lộ trình. Chạm mục tiêu.",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1551,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "3.0 → 4.0",
+      "words": 3,
+      "chars": 9,
+      "lines": 1,
+      "size": 47,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 1741,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4.0 → 5.0",
+      "words": 3,
+      "chars": 9,
+      "lines": 1,
+      "size": 47,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.21,
+      "top": 1741,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "5.0 → 6.0–6.5",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 47,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.21,
+      "top": 1741,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3.450.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 2056,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3.800.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.21,
+      "top": 2056,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4.150.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.21,
+      "top": 2056,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Chưa biết mình ở band nào?",
+      "words": 6,
+      "chars": 26,
+      "lines": 1,
+      "size": 35,
+      "vw": 2.4,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 2382,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Chọn hình thức học phù hợp.",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 2624,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1:1",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.062,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 2726,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "1:2",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.062,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.22,
+      "top": 2726,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4–6",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.062,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.22,
+      "top": 2726,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8–10",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.062,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3024,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "THPTQG",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.062,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 3024,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Lớp nhỏ. Tiến bộ thật.",
+      "words": 5,
+      "chars": 22,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3387,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 3485,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "02.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.22,
+      "top": 3485,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "03.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.22,
+      "top": 3485,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "04.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 3725,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "05.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.22,
+      "top": 3725,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "06.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.22,
+      "top": 3725,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Học viên nói gì về Như?",
+      "words": 6,
+      "chars": 23,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 4080,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bạn có thể đang thắc mắc...",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5310,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bắt đầu ngay hôm nay.",
+      "words": 5,
+      "chars": 21,
+      "lines": 2,
+      "size": 65,
+      "vw": 4.5,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 6325,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 31,
+     "maxLines": 4,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 4,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Montserrat",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      21,
+      23,
+      24,
+      28,
+      30,
+      35,
+      47,
+      48,
+      52,
+      65,
+      79,
+      128
+     ],
+     "sizeCount": 21,
+     "notLoaded": [],
+     "body": {
+      "font": "Montserrat",
+      "size": 15,
+      "leading": 1.7,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 113,
+     "max": {
+      "size": 128,
+      "vw": 8.9,
+      "font": "Montserrat",
+      "text": "8.0"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 12,
+     "microLabelShare": 0.039,
+     "microSamples": [
+      "YOUR IELTS JOURNEY • ONLINE CLASSES",
+      "MEET YOUR TEACHER",
+      "01 / MEET YOUR TEACHER",
+      "NEXT INTAKE ✦",
+      "LEARNING FORMATS",
+      "STUDENT MESSAGE"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0.08,
+     "smallText": 29
+    },
+    "eyebrows": [
+     {
+      "text": "YOUR IELTS JOURNEY • ONLINE CLASSES",
+      "above": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 181
+     },
+     {
+      "text": "MEET YOUR TEACHER",
+      "above": "8.0",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 304
+     },
+     {
+      "text": "01 / MEET YOUR TEACHER",
+      "above": "Hi, I'm Như!",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1176
+     },
+     {
+      "text": "STAGE 01",
+      "above": "3.0 → 4.0",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 1692
+     },
+     {
+      "text": "STAGE 02",
+      "above": "4.0 → 5.0",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 1692
+     },
+     {
+      "text": "STAGE 03",
+      "above": "5.0 → 6.0–6.5",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 1692
+     },
+     {
+      "text": "NEXT INTAKE ✦",
+      "above": "Chưa biết mình ở band nào?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 2355
+     },
+     {
+      "text": "LEARNING FORMATS",
+      "above": "Chọn hình thức học phù hợp.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 2594
+     },
+     {
+      "text": "06 / LET'S GET STARTED",
+      "above": "Bắt đầu ngay hôm nay.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 6295
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01 / MEET YOUR TEACHER",
+      "size": 12,
+      "top": 1176
+     },
+     {
+      "text": "01",
+      "size": 13,
+      "top": 2494
+     },
+     {
+      "text": "02",
+      "size": 13,
+      "top": 2494
+     },
+     {
+      "text": "03",
+      "size": 13,
+      "top": 2494
+     },
+     {
+      "text": "04",
+      "size": 13,
+      "top": 2494
+     },
+     {
+      "text": "01.",
+      "size": 30,
+      "top": 3485
+     },
+     {
+      "text": "02.",
+      "size": 30,
+      "top": 3485
+     },
+     {
+      "text": "03.",
+      "size": 30,
+      "top": 3485
+     },
+     {
+      "text": "04.",
+      "size": 30,
+      "top": 3725
+     },
+     {
+      "text": "05.",
+      "size": 30,
+      "top": 3725
+     },
+     {
+      "text": "06.",
+      "size": 30,
+      "top": 3725
+     },
+     {
+      "text": "06 / LET'S GET STARTED",
+      "size": 12,
+      "top": 6295
+     }
+    ],
+    "color": {
+     "bodyBg": "#e4efff",
+     "bodyBgHsl": {
+      "h": 216,
+      "s": 1,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#102b50",
+       "share": 0.59
+      },
+      {
+       "color": "#294765",
+       "share": 0.2
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.09
+      },
+      {
+       "color": "#36516e",
+       "share": 0.05
+      },
+      {
+       "color": "#f2f7ff",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ffb3a7",
+      "hsl": {
+       "h": 8,
+       "s": 1,
+       "l": 0.83
+      },
+      "fg": "#102b50"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 21,
+     "inHero": 5,
+     "radius": 14,
+     "height": 54,
+     "withShadow": 8,
+     "withGradient": 8,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "EN",
+      "Đăng ký học",
+      "Học thử miễn phí →",
+      "Khám phá khóa học",
+      "Đăng ký học →"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 37,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "a.btn.pink → rgba(190, 81, 66, 0.16) 0px 6px 20px 0px",
+      "div.art → rgba(6, 31, 77, 0.314) 0px 30px 70px 0px",
+      "div.score → rgba(7, 41, 85, 0.4) 0px 20px 50px 0px",
+      "div.float → rgba(16, 43, 80, 0.267) 0px 12px 30px 0px"
+     ],
+     "gradients": 12,
+     "scrims": 12,
+     "gradientSamples": [
+      "section.hero → radial-gradient(at 85% 10%, rgb(22, 141, 247) 0px, rgba(0, 0, 0, 0) 48%), radial-gradient(at 10% 95%, rgb(71, ",
+      "div.score → linear-gradient(145deg, rgb(254, 254, 254), rgb(220, 236, 255))",
+      "div.stat → linear-gradient(145deg, rgb(228, 239, 255), rgb(213, 231, 255))",
+      "div.stat → linear-gradient(145deg, rgb(228, 239, 255), rgb(213, 231, 255))"
+     ],
+     "gradientText": 1,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header 1440px",
+      "div.chat-head 322px",
+      "div.chat-head 322px",
+      "div.chat-head 322px",
+      "div.chat-head 322px"
+     ],
+     "outlinedBoxes": 30,
+     "dashed": 0,
+     "blurred": 2,
+     "roundedBoxes": 30,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 2,
+     "mediaRadius": 10,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 910
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1664
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2703
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3460
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 4194
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 89,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "montserrat"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 6965,
+    "margins": {
+     "left": 154,
+     "right": 180
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 89,
+      "height": 771,
+      "words": 87,
+      "media": 0,
+      "middle": 198,
+      "heading": {
+       "text": "8.0",
+       "size": 128,
+       "tag": "div"
+      },
+      "left": 154,
+      "right": 177,
+      "textLeft": 154,
+      "textRight": 177,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.wrap.stats",
+      "tag": "div",
+      "top": 835,
+      "height": 265,
+      "words": 16,
+      "media": 0,
+      "middle": 205,
+      "heading": {
+       "text": "8–10",
+       "size": 30,
+       "tag": "b"
+      },
+      "left": 243,
+      "right": 241,
+      "textLeft": 243,
+      "textRight": 241,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#teacher.wrap.split",
+      "tag": "section",
+      "top": 1135,
+      "height": 336,
+      "words": 63,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Hi, I'm Như!",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 197,
+      "right": 404,
+      "textLeft": 197,
+      "textRight": 404,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#courses.wrap.reveal",
+      "tag": "section",
+      "top": 1521,
+      "height": 1043,
+      "words": 215,
+      "media": 0,
+      "middle": 34,
+      "heading": {
+       "text": "Chọn lộ trình. Chạm mục tiêu.",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 180,
+      "textLeft": 154,
+      "textRight": 184,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#formats.wrap.reveal",
+      "tag": "section",
+      "top": 2563,
+      "height": 739,
+      "words": 114,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Chọn hình thức học phù hợp.",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 200,
+      "textLeft": 154,
+      "textRight": 200,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.tint",
+      "tag": "section",
+      "top": 3302,
+      "height": 693,
+      "words": 96,
+      "media": 0,
+      "middle": 80,
+      "heading": {
+       "text": "Lớp nhỏ. Tiến bộ thật.",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 208,
+      "textLeft": 154,
+      "textRight": 208,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#reviews.tint",
+      "tag": "section",
+      "top": 3995,
+      "height": 1277,
+      "words": 251,
+      "media": 3,
+      "middle": 7,
+      "heading": {
+       "text": "Học viên nói gì về Như?",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 175,
+      "textLeft": 154,
+      "textRight": 175,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#faqSection.wrap.reveal",
+      "tag": "section",
+      "top": 5272,
+      "height": 723,
+      "words": 269,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bạn có thể đang thắc mắc...",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 187,
+      "textLeft": 154,
+      "textRight": 187,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#register.hero",
+      "tag": "section",
+      "top": 5995,
+      "height": 858,
+      "words": 73,
+      "media": 0,
+      "middle": 92,
+      "heading": {
+       "text": "Bắt đầu ngay hôm nay.",
+       "size": 65,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 183,
+      "textLeft": 154,
+      "textRight": 184,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "size": 79,
+      "top": 220,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 175,
+      "n": 14
+     },
+     {
+      "x": 154,
+      "n": 11
+     },
+     {
+      "x": 189,
+      "n": 5
+     },
+     {
+      "x": 560,
+      "n": 4
+     },
+     {
+      "x": 942,
+      "n": 4
+     },
+     {
+      "x": 751,
+      "n": 1
+     },
+     {
+      "x": 836,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 40,
+    "bodySize": 15,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 540,
+     "y": 660,
+     "w": 720,
+     "h": 240
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    1,
+    0.83,
+    0.87,
+    0.82,
+    0.97,
+    1,
+    1,
+    1,
+    1,
+    0.86
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 18,
+    "transitions": 6,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 11131,
+     "screens": 10.9,
+     "words": 1093,
+     "img": 3,
+     "video": 0,
+     "canvas": 0,
+     "svg": 3,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "4AP7uFb4BILzE8Irvua1ASjwYALKJt1tPJpgZwyOfXIbd79N",
+      "n1Ds81RWyFhrA794otYeiAj2vwR6mAAA=",
+      "PIMLxavymOxAquwdNqIBIIvhV+egYYv0sc9itHi6+k8bxpCE"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✦"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "8.0",
+     "words": 1,
+     "chars": 3,
+     "lines": 1,
+     "size": 85,
+     "vw": 11.1,
+     "font": "Montserrat",
+     "weight": 800,
+     "tracking": -0.08,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.47,
+     "top": 615,
+     "gradientText": true,
+     "tag": "div",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+     "words": 7,
+     "lines": 2,
+     "size": 60,
+     "font": "Montserrat"
+    },
+    "headings": [
+     {
+      "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 60,
+      "vw": 7.8,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 171,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "8.0",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 85,
+      "vw": 11.1,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.08,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.47,
+      "top": 615,
+      "gradientText": true,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Hi, I'm Như!",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 1325,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Chọn lộ trình. Chạm mục tiêu.",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 1676,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "3.0 → 4.0",
+      "words": 3,
+      "chars": 9,
+      "lines": 1,
+      "size": 43,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 1844,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3.450.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2103,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4.0 → 5.0",
+      "words": 3,
+      "chars": 9,
+      "lines": 1,
+      "size": 43,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2422,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3.800.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2681,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "5.0 → 6.0–6.5",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 43,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2999,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4.150.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 3259,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Chọn hình thức học phù hợp.",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 3806,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1:1",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.098,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 3880,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "1:2",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.098,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 3880,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4–6",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.098,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 4130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8–10",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.098,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 4130,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "THPTQG",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.098,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 4380,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Lớp nhỏ. Tiến bộ thật.",
+      "words": 5,
+      "chars": 22,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 4669,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 4745,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "02.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 4959,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "03.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 5174,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "04.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 5388,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "05.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 5602,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "06.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 5817,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Học viên nói gì về Như?",
+      "words": 6,
+      "chars": 23,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 6092,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bạn có thể đang thắc mắc...",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 9332,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bắt đầu ngay hôm nay.",
+      "words": 5,
+      "chars": 21,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 10061,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 26,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Montserrat",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      22,
+      23,
+      24,
+      25,
+      28,
+      30,
+      31,
+      32,
+      38,
+      43,
+      60,
+      85
+     ],
+     "sizeCount": 20,
+     "notLoaded": [],
+     "body": {
+      "font": "Montserrat",
+      "size": 15,
+      "leading": 1.7,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 91,
+     "max": {
+      "size": 85,
+      "vw": 11.1,
+      "font": "Montserrat",
+      "text": "8.0"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 12,
+     "microLabelShare": 0.039,
+     "microSamples": [
+      "YOUR IELTS JOURNEY • ONLINE CLASSES",
+      "MEET YOUR TEACHER",
+      "01 / MEET YOUR TEACHER",
+      "NEXT INTAKE ✦",
+      "LEARNING FORMATS",
+      "STUDENT MESSAGE"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0.08,
+     "smallText": 34
+    },
+    "eyebrows": [
+     {
+      "text": "YOUR IELTS JOURNEY • ONLINE CLASSES",
+      "above": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 131
+     },
+     {
+      "text": "MEET YOUR TEACHER",
+      "above": "8.0",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 595
+     },
+     {
+      "text": "01 / MEET YOUR TEACHER",
+      "above": "Hi, I'm Như!",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1295
+     },
+     {
+      "text": "STAGE 01",
+      "above": "3.0 → 4.0",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 1796
+     },
+     {
+      "text": "STAGE 02",
+      "above": "4.0 → 5.0",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 2373
+     },
+     {
+      "text": "STAGE 03",
+      "above": "5.0 → 6.0–6.5",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 2951
+     },
+     {
+      "text": "LEARNING FORMATS",
+      "above": "Chọn hình thức học phù hợp.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3776
+     },
+     {
+      "text": "06 / LET'S GET STARTED",
+      "above": "Bắt đầu ngay hôm nay.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 10032
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01 / MEET YOUR TEACHER",
+      "size": 12,
+      "top": 1295
+     },
+     {
+      "text": "01",
+      "size": 13,
+      "top": 3696
+     },
+     {
+      "text": "02",
+      "size": 13,
+      "top": 3696
+     },
+     {
+      "text": "03",
+      "size": 13,
+      "top": 3696
+     },
+     {
+      "text": "04",
+      "size": 13,
+      "top": 3696
+     },
+     {
+      "text": "01.",
+      "size": 30,
+      "top": 4745
+     },
+     {
+      "text": "02.",
+      "size": 30,
+      "top": 4959
+     },
+     {
+      "text": "03.",
+      "size": 30,
+      "top": 5174
+     },
+     {
+      "text": "04.",
+      "size": 30,
+      "top": 5388
+     },
+     {
+      "text": "05.",
+      "size": 30,
+      "top": 5602
+     },
+     {
+      "text": "06.",
+      "size": 30,
+      "top": 5817
+     },
+     {
+      "text": "06 / LET'S GET STARTED",
+      "size": 12,
+      "top": 10032
+     }
+    ],
+    "color": {
+     "bodyBg": "#e4efff",
+     "bodyBgHsl": {
+      "h": 216,
+      "s": 1,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#d9e9ff",
+       "top": 1768,
+       "hsl": {
+        "h": 215,
+        "s": 1,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#d3e6ff",
+       "top": 2345,
+       "hsl": {
+        "h": 214,
+        "s": 1,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#c7e0ff",
+       "top": 2923,
+       "hsl": {
+        "h": 213,
+        "s": 1,
+        "l": 0.89
+       }
+      },
+      {
+       "color": "#e8f2ff",
+       "top": 6184,
+       "hsl": {
+        "h": 214,
+        "s": 1,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#fefefe",
+       "top": 10220,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#102b50",
+       "share": 0.59
+      },
+      {
+       "color": "#294765",
+       "share": 0.2
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.08
+      },
+      {
+       "color": "#36516e",
+       "share": 0.05
+      },
+      {
+       "color": "#f2f7ff",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ffb3a7",
+      "hsl": {
+       "h": 8,
+       "s": 1,
+       "l": 0.83
+      },
+      "fg": "#102b50"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 20,
+     "inHero": 4,
+     "radius": 14,
+     "height": 54,
+     "withShadow": 8,
+     "withGradient": 8,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Đăng ký học",
+      "Học thử miễn phí →",
+      "Khám phá khóa học",
+      "Đăng ký học →"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 37,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "a.btn.pink → rgba(190, 81, 66, 0.16) 0px 6px 20px 0px",
+      "div.art → rgba(6, 31, 77, 0.314) 0px 30px 70px 0px",
+      "div.score → rgba(7, 41, 85, 0.4) 0px 20px 50px 0px",
+      "div.float → rgba(16, 43, 80, 0.267) 0px 12px 30px 0px"
+     ],
+     "gradients": 16,
+     "scrims": 12,
+     "gradientSamples": [
+      "section.hero → radial-gradient(at 85% 10%, rgb(22, 141, 247) 0px, rgba(0, 0, 0, 0) 48%), radial-gradient(at 10% 95%, rgb(71, ",
+      "div.score → linear-gradient(145deg, rgb(254, 254, 254), rgb(220, 236, 255))",
+      "div.stat → linear-gradient(145deg, rgb(228, 239, 255), rgb(213, 231, 255))",
+      "div.stat → linear-gradient(145deg, rgb(228, 239, 255), rgb(213, 231, 255))"
+     ],
+     "gradientText": 1,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header 768px",
+      "div.chat-head 690px",
+      "div.chat-head 690px",
+      "div.chat-head 690px",
+      "div.chat-head 690px"
+     ],
+     "outlinedBoxes": 30,
+     "dashed": 0,
+     "blurred": 2,
+     "roundedBoxes": 30,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 3,
+     "mediaRadius": 10,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 969
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3863
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "montserrat"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 11131,
+    "margins": {
+     "left": 18,
+     "right": 39
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 73,
+      "height": 920,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Vững tiếng Anh.",
+       "size": 60,
+       "tag": "h1"
+      },
+      "left": 18,
+      "right": 191,
+      "textLeft": 18,
+      "textRight": 191,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wrap.stats",
+      "tag": "div",
+      "top": 969,
+      "height": 274,
+      "words": 16,
+      "media": 0,
+      "middle": 272,
+      "heading": {
+       "text": "8–10",
+       "size": 25,
+       "tag": "b"
+      },
+      "left": 150,
+      "right": 143,
+      "textLeft": 150,
+      "textRight": 143,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#teacher.wrap.split",
+      "tag": "section",
+      "top": 1263,
+      "height": 347,
+      "words": 63,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Hi, I'm Như!",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 42,
+      "right": 53,
+      "textLeft": 42,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#courseGrid.grid",
+      "tag": "div",
+      "top": 1768,
+      "height": 1713,
+      "words": 152,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "3.0 → 4.0",
+       "size": 43,
+       "tag": "div"
+      },
+      "left": 46,
+      "right": 46,
+      "textLeft": 46,
+      "textRight": 283,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.intake",
+      "tag": "div",
+      "top": 3516,
+      "height": 229,
+      "words": 45,
+      "media": 0,
+      "middle": 46,
+      "heading": {
+       "text": "Chưa biết mình ở band nào?",
+       "size": 24,
+       "tag": "h3"
+      },
+      "left": 41,
+      "right": 41,
+      "textLeft": 41,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#formats.wrap.reveal",
+      "tag": "section",
+      "top": 3750,
+      "height": 860,
+      "words": 114,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Chọn hình thức học phù hợp.",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 63,
+      "textLeft": 18,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.tint",
+      "tag": "section",
+      "top": 4611,
+      "height": 1423,
+      "words": 96,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Lớp nhỏ. Tiến bộ thật.",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 203,
+      "textLeft": 18,
+      "textRight": 203,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#reviews.tint",
+      "tag": "section",
+      "top": 6034,
+      "height": 3267,
+      "words": 251,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Học viên nói gì về Như?",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 39,
+      "textLeft": 18,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faqSection.wrap.reveal",
+      "tag": "section",
+      "top": 9301,
+      "height": 677,
+      "words": 237,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bạn có thể đang thắc mắc...",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 41,
+      "textLeft": 18,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#register.hero",
+      "tag": "section",
+      "top": 9978,
+      "height": 992,
+      "words": 73,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bắt đầu ngay hôm nay.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 47,
+      "textLeft": 18,
+      "textRight": 86,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 10970,
+      "height": 161,
+      "words": 10,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 183,
+      "right": 183,
+      "textLeft": 183,
+      "textRight": 183,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "size": 60,
+      "top": 171,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "Như Nguyễn",
+      "side": "left",
+      "px": 14
+     }
+    ],
+    "edges": [
+     {
+      "x": 35,
+      "n": 23
+     },
+     {
+      "x": 18,
+      "n": 11
+     },
+     {
+      "x": 46,
+      "n": 4
+     },
+     {
+      "x": 407,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 40,
+    "bodySize": 15,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    1,
+    0.76,
+    0.78,
+    0.92,
+    0.84,
+    0.88,
+    0.93,
+    1,
+    1,
+    1,
+    1,
+    0.9
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 18,
+    "transitions": 6,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 11861,
+     "screens": 14.1,
+     "words": 1093,
+     "img": 3,
+     "video": 0,
+     "canvas": 0,
+     "svg": 3,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "4AP7uFb4BILzE8Irvua1ASjwYALKJt1tPJpgZwyOfXIbd79N",
+      "PIMLxavymOxAquwdNqIBIIvhV+egYYv0sc9itHi6+k8bxpCE"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✦"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "8.0",
+     "words": 1,
+     "chars": 3,
+     "lines": 1,
+     "size": 85,
+     "vw": 21.8,
+     "font": "Montserrat",
+     "weight": 800,
+     "tracking": -0.08,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.72,
+     "top": 704,
+     "gradientText": true,
+     "tag": "div",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+     "words": 7,
+     "lines": 3,
+     "size": 39,
+     "font": "Montserrat"
+    },
+    "headings": [
+     {
+      "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "words": 7,
+      "chars": 35,
+      "lines": 3,
+      "size": 39,
+      "vw": 10,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 171,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "8.0",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 85,
+      "vw": 21.8,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.08,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.72,
+      "top": 704,
+      "gradientText": true,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8.5",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 845,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "9.0",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 845,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "7.5",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 845,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "7.5",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 845,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "Hi, I'm Như!",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 1393,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Chọn lộ trình. Chạm mục tiêu.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 1821,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "3.0 → 4.0",
+      "words": 3,
+      "chars": 9,
+      "lines": 1,
+      "size": 43,
+      "vw": 11,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 2050,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3.450.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 2335,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4.0 → 5.0",
+      "words": 3,
+      "chars": 9,
+      "lines": 1,
+      "size": 43,
+      "vw": 11,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 2653,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3.800.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 2938,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "5.0 → 6.0–6.5",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 43,
+      "vw": 11,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 3256,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4.150.000đ",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.036,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 3567,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Chưa biết mình ở band nào?",
+      "words": 6,
+      "chars": 26,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3881,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Chọn hình thức học phù hợp.",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 4263,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1:1",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.1,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 4372,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "1:2",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.1,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 4372,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4–6",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.1,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 4676,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8–10",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.1,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 4676,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "THPTQG",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.1,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 4981,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Lớp nhỏ. Tiến bộ thật.",
+      "words": 5,
+      "chars": 22,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 5294,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 5370,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "02.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 5610,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "03.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 5850,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "04.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 6090,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "05.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 6330,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "06.",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 6544,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Học viên nói gì về Như?",
+      "words": 6,
+      "chars": 23,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 6819,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bạn có thể đang thắc mắc...",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 9729,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bắt đầu ngay hôm nay.",
+      "words": 5,
+      "chars": 21,
+      "lines": 2,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 10648,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Đăng ký học",
+      "words": 3,
+      "chars": 11,
+      "lines": 1,
+      "size": 22.5,
+      "vw": 5.8,
+      "font": "Montserrat",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 10906,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 32,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 4,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Montserrat",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      28,
+      30,
+      32,
+      38,
+      39,
+      43,
+      85
+     ],
+     "sizeCount": 19,
+     "notLoaded": [],
+     "body": {
+      "font": "Montserrat",
+      "size": 15,
+      "leading": 1.7,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 85,
+      "vw": 21.8,
+      "font": "Montserrat",
+      "text": "8.0"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 12,
+     "microLabelShare": 0.039,
+     "microSamples": [
+      "YOUR IELTS JOURNEY • ONLINE CLASSES",
+      "MEET YOUR TEACHER",
+      "01 / MEET YOUR TEACHER",
+      "NEXT INTAKE ✦",
+      "LEARNING FORMATS",
+      "STUDENT MESSAGE"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0.08,
+     "smallText": 34
+    },
+    "eyebrows": [
+     {
+      "text": "YOUR IELTS JOURNEY • ONLINE CLASSES",
+      "above": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 131
+     },
+     {
+      "text": "MEET YOUR TEACHER",
+      "above": "8.0",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 685
+     },
+     {
+      "text": "01 / MEET YOUR TEACHER",
+      "above": "Hi, I'm Như!",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1364
+     },
+     {
+      "text": "STAGE 01",
+      "above": "3.0 → 4.0",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 2001
+     },
+     {
+      "text": "STAGE 02",
+      "above": "4.0 → 5.0",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 2605
+     },
+     {
+      "text": "STAGE 03",
+      "above": "5.0 → 6.0–6.5",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 3208
+     },
+     {
+      "text": "NEXT INTAKE ✦",
+      "above": "Chưa biết mình ở band nào?",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3853
+     },
+     {
+      "text": "LEARNING FORMATS",
+      "above": "Chọn hình thức học phù hợp.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 4233
+     },
+     {
+      "text": "06 / LET'S GET STARTED",
+      "above": "Bắt đầu ngay hôm nay.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 10618
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01 / MEET YOUR TEACHER",
+      "size": 12,
+      "top": 1364
+     },
+     {
+      "text": "01",
+      "size": 13,
+      "top": 4035
+     },
+     {
+      "text": "02",
+      "size": 13,
+      "top": 4035
+     },
+     {
+      "text": "03",
+      "size": 13,
+      "top": 4079
+     },
+     {
+      "text": "04",
+      "size": 13,
+      "top": 4079
+     },
+     {
+      "text": "01.",
+      "size": 30,
+      "top": 5370
+     },
+     {
+      "text": "02.",
+      "size": 30,
+      "top": 5610
+     },
+     {
+      "text": "03.",
+      "size": 30,
+      "top": 5850
+     },
+     {
+      "text": "04.",
+      "size": 30,
+      "top": 6090
+     },
+     {
+      "text": "05.",
+      "size": 30,
+      "top": 6330
+     },
+     {
+      "text": "06.",
+      "size": 30,
+      "top": 6544
+     },
+     {
+      "text": "06 / LET'S GET STARTED",
+      "size": 12,
+      "top": 10618
+     }
+    ],
+    "color": {
+     "bodyBg": "#e4efff",
+     "bodyBgHsl": {
+      "h": 216,
+      "s": 1,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#d9e9ff",
+       "top": 1973,
+       "hsl": {
+        "h": 215,
+        "s": 1,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#d3e6ff",
+       "top": 2577,
+       "hsl": {
+        "h": 214,
+        "s": 1,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#c7e0ff",
+       "top": 3180,
+       "hsl": {
+        "h": 213,
+        "s": 1,
+        "l": 0.89
+       }
+      },
+      {
+       "color": "#e8f2ff",
+       "top": 6972,
+       "hsl": {
+        "h": 214,
+        "s": 1,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#fefefe",
+       "top": 10877,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#102b50",
+       "share": 0.59
+      },
+      {
+       "color": "#294765",
+       "share": 0.2
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.08
+      },
+      {
+       "color": "#36516e",
+       "share": 0.05
+      },
+      {
+       "color": "#f2f7ff",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ffb3a7",
+      "hsl": {
+       "h": 8,
+       "s": 1,
+       "l": 0.83
+      },
+      "fg": "#102b50"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 20,
+     "inHero": 4,
+     "radius": 14,
+     "height": 52,
+     "withShadow": 8,
+     "withGradient": 8,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Đăng ký học",
+      "Học thử miễn phí →",
+      "Khám phá khóa học",
+      "Đăng ký học →"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 37,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "a.btn.pink → rgba(190, 81, 66, 0.16) 0px 6px 20px 0px",
+      "div.art → rgba(6, 31, 77, 0.314) 0px 30px 70px 0px",
+      "div.score → rgba(7, 41, 85, 0.4) 0px 20px 50px 0px",
+      "div.float → rgba(16, 43, 80, 0.267) 0px 12px 30px 0px"
+     ],
+     "gradients": 19,
+     "scrims": 12,
+     "gradientSamples": [
+      "section.hero → radial-gradient(at 85% 10%, rgb(22, 141, 247) 0px, rgba(0, 0, 0, 0) 48%), radial-gradient(at 10% 95%, rgb(71, ",
+      "a.btn.pink → linear-gradient(115deg, rgb(255, 179, 167), rgb(255, 149, 136))",
+      "div.score → linear-gradient(145deg, rgb(254, 254, 254), rgb(220, 236, 255))",
+      "div.stat → linear-gradient(145deg, rgb(228, 239, 255), rgb(213, 231, 255))"
+     ],
+     "gradientText": 1,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header 390px",
+      "div.chat-head 312px",
+      "div.chat-head 312px",
+      "div.chat-head 312px",
+      "div.chat-head 312px"
+     ],
+     "outlinedBoxes": 36,
+     "dashed": 0,
+     "blurred": 2,
+     "roundedBoxes": 36,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 2,
+     "mediaRadius": 10,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1058
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 4355
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "montserrat"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 11861,
+    "margins": {
+     "left": 18,
+     "right": 31
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 73,
+      "height": 1009,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Vững tiếng Anh.",
+       "size": 39,
+       "tag": "h1"
+      },
+      "left": 18,
+      "right": 21,
+      "textLeft": 18,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wrap.stats",
+      "tag": "div",
+      "top": 1058,
+      "height": 254,
+      "words": 16,
+      "media": 0,
+      "middle": 86,
+      "heading": null,
+      "left": 56,
+      "right": 52,
+      "textLeft": 56,
+      "textRight": 52,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#teacher.wrap.split",
+      "tag": "section",
+      "top": 1332,
+      "height": 423,
+      "words": 63,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Hi, I'm Như!",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 42,
+      "right": 44,
+      "textLeft": 42,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#courseGrid.grid",
+      "tag": "div",
+      "top": 1973,
+      "height": 1815,
+      "words": 152,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "3.0 → 4.0",
+       "size": 43,
+       "tag": "div"
+      },
+      "left": 46,
+      "right": 46,
+      "textLeft": 46,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.intake",
+      "tag": "div",
+      "top": 3824,
+      "height": 378,
+      "words": 45,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Chưa biết mình ở band nào?",
+       "size": 24,
+       "tag": "h3"
+      },
+      "left": 41,
+      "right": 41,
+      "textLeft": 41,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#formats.wrap.reveal",
+      "tag": "section",
+      "top": 4207,
+      "height": 1029,
+      "words": 114,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Chọn hình thức học phù hợp.",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 37,
+      "textLeft": 18,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.tint",
+      "tag": "section",
+      "top": 5236,
+      "height": 1525,
+      "words": 96,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Lớp nhỏ. Tiến bộ thật.",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 31,
+      "textLeft": 18,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#reviews.tint",
+      "tag": "section",
+      "top": 6761,
+      "height": 2938,
+      "words": 251,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Học viên nói gì về Như?",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 22,
+      "textLeft": 18,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faqSection.wrap.reveal",
+      "tag": "section",
+      "top": 9699,
+      "height": 865,
+      "words": 237,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bạn có thể đang thắc mắc...",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 36,
+      "textLeft": 18,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#register.hero",
+      "tag": "section",
+      "top": 10564,
+      "height": 1110,
+      "words": 73,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bắt đầu ngay hôm nay.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 26,
+      "textLeft": 18,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 11674,
+      "height": 187,
+      "words": 10,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 70,
+      "right": 70,
+      "textLeft": 70,
+      "textRight": 70,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Vững tiếng Anh. Tiến xa cùng IELTS.",
+      "size": 39,
+      "top": 171,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "Như Nguyễn",
+      "side": "left",
+      "px": 14
+     }
+    ],
+    "edges": [
+     {
+      "x": 35,
+      "n": 23
+     },
+     {
+      "x": 18,
+      "n": 11
+     },
+     {
+      "x": 46,
+      "n": 4
+     },
+     {
+      "x": 218,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 40,
+    "bodySize": 15,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"Vững tiếng Anh. Tiến xa cùng IELTS.\" → 4 lines (7 words, 79px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "9 eyebrow/kicker label(s) above headings: \"YOUR IELTS JOURNEY • ONLINE CLASSES\" above \"Vững tiếng Anh. Tiến xa cùng IELTS.\"; \"MEET YOUR TEACHER\" above \"8.0\"; \"01 / MEET YOUR TEACHER\" above \"Hi, I'm Như!\"; \"STAGE 01\" (pill) above \"3.0 → 4.0\"; \"STAGE 02\" (pill) above \"4.0 → 5.0\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01 / MEET YOUR TEACHER\", \"01\", \"02\", \"03\", \"04\", \"01.\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "12 tiny uppercase letter-spaced labels (e.g. \"YOUR IELTS JOURNEY • ONLINE CLASSES\", \"MEET YOUR TEACHER\", \"01 / MEET YOUR TEACHER\", \"NEXT INTAKE ✦\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: ✦",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "12 gradient fill(s): section.hero → radial-gradient(at 85% 10%, rgb(22, 141, 247) 0px, rgba(0, 0, 0, 0) 48%), radial-gradient(at 10% 95%, rgb(71,  | div.score → linear-gradient(145deg, rgb(254, 254, 254), rgb(220, 236, 255)) | div.stat → linear-gradient(145deg, rgb(228, 239, 255), rgb(213, 231, 255))",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient-text",
+   "width": 1440,
+   "message": "1 gradient-filled text element(s).",
+   "fix": "Solid colour text.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "37 box-shadow(s) on elements at rest: a.btn.pink → rgba(190, 81, 66, 0.16) 0px 6px 20px 0px | div.art → rgba(6, 31, 77, 0.314) 0px 30px 70px 0px | div.score → rgba(7, 41, 85, 0.4) 0px 20px 50px 0px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "button-fx",
+   "width": 1440,
+   "message": "Buttons with gradient fill and shadow/glow.",
+   "fix": "Flat fill, one colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "7 thin rule(s)/divider line(s): header 1440px | div.chat-head 322px | div.chat-head 322px | div.chat-head 322px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "30 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "2 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "5 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "21 different font sizes (9, 10, 11, 12, 13, 14, 15, 17, 18, 21, 23, 24, 28, 30, 35, 47, 48, 52, 65, 79, 128).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 15px.",
+   "fix": "Body copy 16–20px.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 2 picture(s) on the page (2 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 1440,
+   "message": "Longest paragraph runs about 113 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch).",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "29 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 154px on the left, 180px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 768,
+   "message": "1 text block(s) sit within 16px of the screen edge: \"Như Nguyễn\" (14px from the left)",
+   "fix": "Keep text inside the page margin (16–32px or more). Only display type deliberately bled past the edge may touch it."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "1 headline(s) wrap past two lines at 390px: \"Vững tiếng Anh. Tiến xa cùng IELTS.\" → 3 lines (7 words, 39px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "edge-text",
+   "width": 390,
+   "message": "1 text block(s) sit 12–15px from the phone's edge: \"Như Nguyễn\" (14px)",
+   "fix": "The page margin is 16–20px on a phone; the header and the corner labels sit on it too."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\desktop-page-01.jpg",
+    "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\tablet-page-01.jpg",
+    "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\mobile-page-01.jpg",
+    "C:\\Users\\prokh\\Downloads\\Tài Liệu Đồ\\nộp đồ án review 3\\web cua be\\.taste-skill\\before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
